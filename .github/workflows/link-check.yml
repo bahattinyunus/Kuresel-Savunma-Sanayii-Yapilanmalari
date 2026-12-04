@@ -1,0 +1,87 @@
+name: Repo Kalite ve Bağlantı Doğrulama
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  validate-repo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Depoyu indir
+        uses: actions/checkout@v4
+
+      - name: Python ortamını kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Markdown yerel bağlantıları ve veri dosyalarını doğrula
+        run: |
+          python3 - << 'EOF'
+          import csv
+          import json
+          import os
+          import re
+          import sys
+
+          root = os.getcwd()
+          errors = []
+
+          # 1. Markdown internal link check
+          link_re = re.compile(r'\[[^\]]*\]\(([^)#\s]+)')
+          md_count = 0
+          for dirpath, dirnames, filenames in os.walk(root):
+              dirnames[:] = [d for d in dirnames if d != '.git']
+              for fn in filenames:
+                  if not fn.endswith('.md'):
+                      continue
+                  md_count += 1
+                  fpath = os.path.join(dirpath, fn)
+                  with open(fpath, 'r', encoding='utf-8') as f:
+                      text = f.read()
+                  for m in link_re.finditer(text):
+                      target = m.group(1)
+                      if target.startswith(('http://', 'https://', 'mailto:')):
+                          continue
+                      resolved = os.path.normpath(os.path.join(dirpath, target))
+                      if not os.path.exists(resolved):
+                          rel = os.path.relpath(fpath, root)
+                          errors.append(f"Kirik baglanti: {rel} -> {target}")
+
+          # 2. JSON dataset validation
+          json_path = os.path.join(root, 'data', 'ulkeler-modeller.json')
+          if os.path.exists(json_path):
+              try:
+                  with open(json_path, 'r', encoding='utf-8') as f:
+                      data = json.load(f)
+                  models = data.get('models', [])
+                  if len(models) < 15:
+                      errors.append(f"JSON icinde en az 15 model bekleniyor, bulunan: {len(models)}")
+                  for m in models:
+                      rp = os.path.join(root, m.get('report_path', ''))
+                      if not os.path.exists(rp):
+                          errors.append(f"JSON report_path bulunamadi: {m.get('report_path')}")
+              except Exception as exc:
+                  errors.append(f"JSON gecersiz: {exc}")
+
+          # 3. CSV dataset validation
+          csv_path = os.path.join(root, 'data', 'ulkeler-modeller.csv')
+          if os.path.exists(csv_path):
+              try:
+                  with open(csv_path, 'r', encoding='utf-8') as f:
+                      rows = list(csv.DictReader(f))
+                  if len(rows) < 15:
+                      errors.append(f"CSV icinde en az 15 satir bekleniyor, bulunan: {len(rows)}")
+              except Exception as exc:
+                  errors.append(f"CSV gecersiz: {exc}")
+
+          print(f"Kontrol edilen Markdown dosyasi: {md_count}")
+          if errors:
+              for e in errors:
+                  print(f"HATA: {e}")
+              sys.exit(1)
+          print("Tum baglantilar ve veri setleri gecerli!")
+          EOF

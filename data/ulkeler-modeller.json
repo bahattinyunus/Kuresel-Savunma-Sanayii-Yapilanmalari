@@ -1,0 +1,713 @@
+{
+  "metadata": {
+    "title": "Küresel Savunma Sanayii Yapılanmaları — 15 Model Karşılaştırmalı Veri Seti",
+    "version": "1.0.0",
+    "updated": "2026-12-04",
+    "total_models": 15,
+    "scale": {
+      "min": 1,
+      "max": 10,
+      "description": "1 = Çok Zayıf / Yüksek Risk, 10 = Küresel Ölçekte Lider / En Verimli"
+    },
+    "clusters": [
+      "Piyasa & Sermaye Odaklı",
+      "Devlet & Holding Odaklı",
+      "Sivil Sanayi & Hibrit",
+      "Yeni Nesil Hızlı Ölçeklenen"
+    ],
+    "dimensions": [
+      {
+        "key": "inovasyon",
+        "label": "İnovasyon Hızı"
+      },
+      {
+        "key": "seri_uretim",
+        "label": "Seri Üretim"
+      },
+      {
+        "key": "maliyet_etkinligi",
+        "label": "Maliyet Etkinliği"
+      },
+      {
+        "key": "stratejik_ozerklik",
+        "label": "Stratejik Özerklik"
+      },
+      {
+        "key": "ihracat_cevikligi",
+        "label": "İhracat Çevikliği"
+      },
+      {
+        "key": "dual_use",
+        "label": "Dual-Use Yayılımı"
+      },
+      {
+        "key": "savas_olceklenmesi",
+        "label": "Savaş Ölçeklenmesi"
+      },
+      {
+        "key": "sermaye_erisimi",
+        "label": "Sermaye Erişimi"
+      },
+      {
+        "key": "burokrasi_dusuklugu",
+        "label": "Bürokrasi Düşüklüğü"
+      },
+      {
+        "key": "kobi_startup",
+        "label": "KOBİ / Start-Up"
+      }
+    ]
+  },
+  "models": [
+    {
+      "id": "abd-ingiltere",
+      "rank": 6,
+      "name": "ABD & İngiltere",
+      "countries": [
+        "ABD",
+        "Birleşik Krallık"
+      ],
+      "cluster": "Piyasa & Sermaye Odaklı",
+      "archetype": "Finansal-Endüstriyel Özel Sektör",
+      "actors": [
+        "Lockheed Martin",
+        "RTX",
+        "Northrop Grumman",
+        "General Dynamics",
+        "Boeing",
+        "BAE Systems",
+        "Rolls-Royce",
+        "Anduril",
+        "Palantir",
+        "DARPA",
+        "DIU"
+      ],
+      "flagship_systems": [
+        "F-35 Lightning II",
+        "B-21 Raider",
+        "Aegis",
+        "Lattice OS",
+        "GCAP / Tempest"
+      ],
+      "strength": "Dev sermaye piyasası & DARPA/VC",
+      "vulnerability": "Cost-Plus maliyet şişmesi & seri üretim tıkanması",
+      "scores": {
+        "inovasyon": 9.5,
+        "seri_uretim": 5.5,
+        "maliyet_etkinligi": 3.5,
+        "stratejik_ozerklik": 9.5,
+        "ihracat_cevikligi": 8.5,
+        "dual_use": 8.5,
+        "savas_olceklenmesi": 6.0,
+        "sermaye_erisimi": 10.0,
+        "burokrasi_dusuklugu": 5.0,
+        "kobi_startup": 8.5
+      },
+      "average_score": 7.45,
+      "report_path": "01-ulkeler-ve-modeller/abd-ingiltere-finansal-ozel-sektor.md"
+    },
+    {
+      "id": "cin-rusya",
+      "rank": 8,
+      "name": "Çin & Rusya",
+      "countries": [
+        "Çin",
+        "Rusya"
+      ],
+      "cluster": "Devlet & Holding Odaklı",
+      "archetype": "Merkezi Devlet Holdingi (SOE/MCF)",
+      "actors": [
+        "AVIC",
+        "NORINCO",
+        "CSSC",
+        "CASC",
+        "Rostec",
+        "Almaz-Antey",
+        "UAC",
+        "USC"
+      ],
+      "flagship_systems": [
+        "J-20",
+        "Type 055 Destroyer",
+        "DF-17 Hipersonik",
+        "S-400",
+        "Su-57",
+        "Lancet"
+      ],
+      "strength": "20–30 yıllık kesintisiz bütçe & harp mobilizasyonu",
+      "vulnerability": "Bürokratik atalet, şeffaflık açığı, ambargo",
+      "scores": {
+        "inovasyon": 6.5,
+        "seri_uretim": 9.5,
+        "maliyet_etkinligi": 8.0,
+        "stratejik_ozerklik": 9.0,
+        "ihracat_cevikligi": 5.5,
+        "dual_use": 6.5,
+        "savas_olceklenmesi": 9.5,
+        "sermaye_erisimi": 8.5,
+        "burokrasi_dusuklugu": 3.0,
+        "kobi_startup": 3.5
+      },
+      "average_score": 6.95,
+      "report_path": "01-ulkeler-ve-modeller/cin-rusya-devlet-holdingleri.md"
+    },
+    {
+      "id": "avrupa-altin-hisse",
+      "rank": 11,
+      "name": "Fransa, Almanya, İtalya",
+      "countries": [
+        "Fransa",
+        "Almanya",
+        "İtalya"
+      ],
+      "cluster": "Sivil Sanayi & Hibrit",
+      "archetype": "Stratejik \"Altın Hisse\" & Şampiyonlar",
+      "actors": [
+        "Thales",
+        "Dassault Aviation",
+        "Naval Group",
+        "Rheinmetall",
+        "Hensoldt",
+        "Leonardo",
+        "Fincantieri",
+        "DGA"
+      ],
+      "flagship_systems": [
+        "Rafale",
+        "Leopard 2A8",
+        "FREMM",
+        "FCAS",
+        "MGCS",
+        "IRIS-T"
+      ],
+      "strength": "Stratejik özerklik + ticari rekabet dengesi",
+      "vulnerability": "Çok uluslu workshare (FCAS/MGCS) gecikmeleri",
+      "scores": {
+        "inovasyon": 7.5,
+        "seri_uretim": 5.5,
+        "maliyet_etkinligi": 5.0,
+        "stratejik_ozerklik": 8.0,
+        "ihracat_cevikligi": 7.5,
+        "dual_use": 7.5,
+        "savas_olceklenmesi": 5.0,
+        "sermaye_erisimi": 7.5,
+        "burokrasi_dusuklugu": 4.5,
+        "kobi_startup": 6.0
+      },
+      "average_score": 6.4,
+      "report_path": "01-ulkeler-ve-modeller/avrupa-altin-hisse-modeli.md"
+    },
+    {
+      "id": "israil",
+      "rank": 2,
+      "name": "İsrail",
+      "countries": [
+        "İsrail"
+      ],
+      "cluster": "Piyasa & Sermaye Odaklı",
+      "archetype": "Askeri Kuluçka & İhracat Ekosistemi",
+      "actors": [
+        "Unit 8200",
+        "Talpiot",
+        "MAFAT",
+        "Rafael",
+        "IAI",
+        "Elbit Systems"
+      ],
+      "flagship_systems": [
+        "Iron Dome",
+        "Arrow-3",
+        "Trophy APS",
+        "Heron",
+        "Spike",
+        "Iron Beam"
+      ],
+      "strength": "Field-to-Lab en hızlı yazılım/siber döngüsü",
+      "vulnerability": "Ağır sanayi ve yüksek adetli mühimmat sınırı",
+      "scores": {
+        "inovasyon": 10.0,
+        "seri_uretim": 5.0,
+        "maliyet_etkinligi": 7.0,
+        "stratejik_ozerklik": 6.5,
+        "ihracat_cevikligi": 9.0,
+        "dual_use": 9.5,
+        "savas_olceklenmesi": 6.0,
+        "sermaye_erisimi": 8.5,
+        "burokrasi_dusuklugu": 9.5,
+        "kobi_startup": 10.0
+      },
+      "average_score": 8.1,
+      "report_path": "01-ulkeler-ve-modeller/israil-askeri-kulucka-modeli.md"
+    },
+    {
+      "id": "guney-kore",
+      "rank": 1,
+      "name": "Güney Kore",
+      "countries": [
+        "Güney Kore"
+      ],
+      "cluster": "Sivil Sanayi & Hibrit",
+      "archetype": "Chaebol & Devlet Güdümlü İhracat",
+      "actors": [
+        "DAPA",
+        "ADD",
+        "Hanwha Aerospace",
+        "KAI",
+        "LIG Nex1",
+        "Hyundai Rotem",
+        "Korea Eximbank"
+      ],
+      "flagship_systems": [
+        "K2 Black Panther",
+        "K9 Thunder",
+        "K239 Chunmoo",
+        "KF-21 Boramae",
+        "FA-50"
+      ],
+      "strength": "Dünyanın en hızlı sıcak üretim hattı & Eximbank",
+      "vulnerability": "Kritik jet motoru ve bazı alt bileşen lisansları",
+      "scores": {
+        "inovasyon": 8.0,
+        "seri_uretim": 10.0,
+        "maliyet_etkinligi": 9.0,
+        "stratejik_ozerklik": 7.5,
+        "ihracat_cevikligi": 10.0,
+        "dual_use": 8.5,
+        "savas_olceklenmesi": 9.0,
+        "sermaye_erisimi": 9.0,
+        "burokrasi_dusuklugu": 7.5,
+        "kobi_startup": 6.5
+      },
+      "average_score": 8.5,
+      "report_path": "01-ulkeler-ve-modeller/guney-kore-chaebol-modeli.md"
+    },
+    {
+      "id": "turkiye",
+      "rank": 4,
+      "name": "Türkiye",
+      "countries": [
+        "Türkiye"
+      ],
+      "cluster": "Yeni Nesil Hızlı Ölçeklenen",
+      "archetype": "Vakıf Şirketleri + Girişimci Özel Sektör",
+      "actors": [
+        "SSB",
+        "TSKGV",
+        "ASELSAN",
+        "TUSAŞ",
+        "ROKETSAN",
+        "HAVELSAN",
+        "ASPİLSAN",
+        "Baykar",
+        "FNSS",
+        "Otokar",
+        "BMC",
+        "Kale"
+      ],
+      "flagship_systems": [
+        "KAAN",
+        "Bayraktar TB2 / AKINCI",
+        "KIZILELMA",
+        "Çelik Kubbe",
+        "MİLGEM",
+        "TCG Anadolu"
+      ],
+      "strength": "Çift motorlu hibrit esneklik & operasyonel çeviklik",
+      "vulnerability": "Dikey tekelleşme çakışması & KOBİ sermaye sığlığı",
+      "scores": {
+        "inovasyon": 8.5,
+        "seri_uretim": 7.5,
+        "maliyet_etkinligi": 8.5,
+        "stratejik_ozerklik": 8.0,
+        "ihracat_cevikligi": 9.0,
+        "dual_use": 6.5,
+        "savas_olceklenmesi": 8.0,
+        "sermaye_erisimi": 6.0,
+        "burokrasi_dusuklugu": 7.0,
+        "kobi_startup": 7.0
+      },
+      "average_score": 7.6,
+      "report_path": "01-ulkeler-ve-modeller/turkiye-tskgv-hibrit-modeli.md"
+    },
+    {
+      "id": "isvec-nordic",
+      "rank": 4,
+      "name": "İsveç & Nordic",
+      "countries": [
+        "İsveç",
+        "Norveç",
+        "Finlandiya"
+      ],
+      "cluster": "Piyasa & Sermaye Odaklı",
+      "archetype": "Niş Teknolojik Egemenlik (Nordic)",
+      "actors": [
+        "Saab",
+        "Investor AB (Wallenberg)",
+        "FMV",
+        "FOI",
+        "Kongsberg",
+        "Nammo",
+        "Patria",
+        "ICEYE",
+        "NORDEFCO"
+      ],
+      "flagship_systems": [
+        "JAS 39 Gripen E",
+        "GlobalEye",
+        "Gotland / A26 AIP Denizaltı",
+        "NSM / NASAMS",
+        "ICEYE SAR Uydu"
+      ],
+      "strength": "Küçük nüfusla MOSA öncülüğü & yüksek mühendislik",
+      "vulnerability": "Küçük iç pazar & ABD/ITAR motor bağımlılığı",
+      "scores": {
+        "inovasyon": 9.0,
+        "seri_uretim": 5.5,
+        "maliyet_etkinligi": 8.0,
+        "stratejik_ozerklik": 7.0,
+        "ihracat_cevikligi": 8.0,
+        "dual_use": 8.5,
+        "savas_olceklenmesi": 6.0,
+        "sermaye_erisimi": 7.5,
+        "burokrasi_dusuklugu": 8.5,
+        "kobi_startup": 8.0
+      },
+      "average_score": 7.6,
+      "report_path": "01-ulkeler-ve-modeller/isvec-nordic-nis-egemenlik-modeli.md"
+    },
+    {
+      "id": "japonya",
+      "rank": 11,
+      "name": "Japonya",
+      "countries": [
+        "Japonya"
+      ],
+      "cluster": "Sivil Sanayi & Hibrit",
+      "archetype": "Keiretsu & Pasifist Dönüşüm (Dual-Use)",
+      "actors": [
+        "MHI",
+        "KHI",
+        "IHI",
+        "MELCO",
+        "Toray",
+        "ATLA",
+        "DISTI"
+      ],
+      "flagship_systems": [
+        "Taigei Sınıfı Denizaltı",
+        "Mogami Fırkateyni",
+        "XF9-1 Motoru",
+        "Type 12 Füze",
+        "GCAP"
+      ],
+      "strength": "Malzeme bilimi (karbon fiber, GaN, CMC) liderliği",
+      "vulnerability": "Düşük adet / yüksek birim maliyet & alt yüklenici çıkışı",
+      "scores": {
+        "inovasyon": 8.0,
+        "seri_uretim": 6.0,
+        "maliyet_etkinligi": 4.5,
+        "stratejik_ozerklik": 8.0,
+        "ihracat_cevikligi": 4.0,
+        "dual_use": 9.5,
+        "savas_olceklenmesi": 5.5,
+        "sermaye_erisimi": 8.5,
+        "burokrasi_dusuklugu": 5.0,
+        "kobi_startup": 5.0
+      },
+      "average_score": 6.4,
+      "report_path": "01-ulkeler-ve-modeller/japonya-keiretsu-dual-use-modeli.md"
+    },
+    {
+      "id": "hindistan",
+      "rank": 14,
+      "name": "Hindistan",
+      "countries": [
+        "Hindistan"
+      ],
+      "cluster": "Devlet & Holding Odaklı",
+      "archetype": "Kamu Tekeli (DPSU) + Atmanirbhar",
+      "actors": [
+        "DRDO",
+        "HAL",
+        "BEL",
+        "BDL",
+        "Mazagon Dock",
+        "Tata",
+        "L&T",
+        "Kalyani",
+        "iDEX"
+      ],
+      "flagship_systems": [
+        "HAL Tejas",
+        "BrahMos",
+        "INS Vikrant",
+        "Akash",
+        "ATAGS"
+      ],
+      "strength": "Dev iç pazar, ithalat yasağı (PIL) & uzay sinerjisi",
+      "vulnerability": "DRDO–üretim kopukluğu & 40 yıllık program gecikmeleri",
+      "scores": {
+        "inovasyon": 5.5,
+        "seri_uretim": 7.0,
+        "maliyet_etkinligi": 7.5,
+        "stratejik_ozerklik": 6.5,
+        "ihracat_cevikligi": 6.0,
+        "dual_use": 6.0,
+        "savas_olceklenmesi": 7.5,
+        "sermaye_erisimi": 7.0,
+        "burokrasi_dusuklugu": 3.5,
+        "kobi_startup": 6.0
+      },
+      "average_score": 6.25,
+      "report_path": "01-ulkeler-ve-modeller/hindistan-psu-atmanirbhar-modeli.md"
+    },
+    {
+      "id": "ukrayna",
+      "rank": 3,
+      "name": "Ukrayna",
+      "countries": [
+        "Ukrayna"
+      ],
+      "cluster": "Yeni Nesil Hızlı Ölçeklenen",
+      "archetype": "Savaş İçi Açık İnovasyon & Dağıtık Üretim",
+      "actors": [
+        "Brave1",
+        "Army of Drones",
+        "DELTA",
+        "UDI (Ukroboronprom)"
+      ],
+      "flagship_systems": [
+        "Magura V5 USV",
+        "Sea Baby USV",
+        "Bohdana Obüs",
+        "Neptune Füzesi",
+        "FPV İHA Ekosistemi"
+      ],
+      "strength": "2–4 haftalık cephe-atölye EH/FPV adaptasyon hızı",
+      "vulnerability": "Ağır hava/deniz platformu ve hammadde dış bağımlılığı",
+      "scores": {
+        "inovasyon": 9.5,
+        "seri_uretim": 8.5,
+        "maliyet_etkinligi": 9.5,
+        "stratejik_ozerklik": 4.5,
+        "ihracat_cevikligi": 5.0,
+        "dual_use": 7.5,
+        "savas_olceklenmesi": 9.5,
+        "sermaye_erisimi": 4.0,
+        "burokrasi_dusuklugu": 9.5,
+        "kobi_startup": 10.0
+      },
+      "average_score": 7.75,
+      "report_path": "01-ulkeler-ve-modeller/ukrayna-brave1-asimetrik-savas-modeli.md"
+    },
+    {
+      "id": "korfez-swf",
+      "rank": 10,
+      "name": "BAE & Suudi Arabistan",
+      "countries": [
+        "Birleşik Arap Emirlikleri",
+        "Suudi Arabistan"
+      ],
+      "cluster": "Yeni Nesil Hızlı Ölçeklenen",
+      "archetype": "Egemen Varlık Fonu (SWF) & Hızlı M&A",
+      "actors": [
+        "EDGE Group",
+        "Tawazun",
+        "ADQ",
+        "Mubadala",
+        "SAMI",
+        "GAMI",
+        "PIF"
+      ],
+      "flagship_systems": [
+        "Al-Tariq",
+        "Hunter Dolanan Mühimmat",
+        "Falaj-3",
+        "THeMIS (Milrem)",
+        "Avante 2200 (SAMI/Navantia)"
+      ],
+      "strength": "Sınırsız sermaye & küresel IP/şirket satın alımı",
+      "vulnerability": "Dar yerli temel bilim tabanı & expat bağımlılığı",
+      "scores": {
+        "inovasyon": 6.5,
+        "seri_uretim": 6.0,
+        "maliyet_etkinligi": 6.0,
+        "stratejik_ozerklik": 4.5,
+        "ihracat_cevikligi": 8.0,
+        "dual_use": 5.5,
+        "savas_olceklenmesi": 5.0,
+        "sermaye_erisimi": 10.0,
+        "burokrasi_dusuklugu": 8.0,
+        "kobi_startup": 6.5
+      },
+      "average_score": 6.6,
+      "report_path": "01-ulkeler-ve-modeller/korfez-varlik-fonu-edge-sami-modeli.md"
+    },
+    {
+      "id": "brezilya",
+      "rank": 9,
+      "name": "Brezilya",
+      "countries": [
+        "Brezilya"
+      ],
+      "cluster": "Sivil Sanayi & Hibrit",
+      "archetype": "Sivil Havacılık Şampiyonu & ToT (BID)",
+      "actors": [
+        "Embraer",
+        "Avibras",
+        "SIATT",
+        "BNDES",
+        "PROSUB"
+      ],
+      "flagship_systems": [
+        "C-390 Millennium",
+        "A-29 Super Tucano",
+        "ASTROS II",
+        "Riachuelo / PROSUB Denizaltı",
+        "MANSUP"
+      ],
+      "strength": "Sivil E-Jets geliriyle C-390 çapraz sübvansiyonu",
+      "vulnerability": "Siyasi bütçe dalgalanması (%75+ personel yükü)",
+      "scores": {
+        "inovasyon": 7.0,
+        "seri_uretim": 6.0,
+        "maliyet_etkinligi": 7.5,
+        "stratejik_ozerklik": 6.5,
+        "ihracat_cevikligi": 8.0,
+        "dual_use": 8.5,
+        "savas_olceklenmesi": 5.0,
+        "sermaye_erisimi": 5.5,
+        "burokrasi_dusuklugu": 6.5,
+        "kobi_startup": 6.0
+      },
+      "average_score": 6.65,
+      "report_path": "01-ulkeler-ve-modeller/brezilya-embraer-bolgesel-sampiyon-modeli.md"
+    },
+    {
+      "id": "polonya",
+      "rank": 13,
+      "name": "Polonya",
+      "countries": [
+        "Polonya"
+      ],
+      "cluster": "Devlet & Holding Odaklı",
+      "archetype": "Devlet Konsolidasyonu & Polonizasyon",
+      "actors": [
+        "PGZ",
+        "HSW",
+        "Mesko",
+        "WB Group",
+        "FWSZ",
+        "BGK"
+      ],
+      "flagship_systems": [
+        "AHS Krab",
+        "Borsuk IFV",
+        "Piorun MANPADS",
+        "Warmate",
+        "K2PL / Homar-K",
+        "Miecznik"
+      ],
+      "strength": "%4+ GSYİH bütçesi & Kore/ABD/UK hızlı ToT",
+      "vulnerability": "3 farklı tank lojistiği & PGZ verimlilik sorunları",
+      "scores": {
+        "inovasyon": 6.0,
+        "seri_uretim": 7.5,
+        "maliyet_etkinligi": 6.5,
+        "stratejik_ozerklik": 5.5,
+        "ihracat_cevikligi": 5.5,
+        "dual_use": 5.0,
+        "savas_olceklenmesi": 8.0,
+        "sermaye_erisimi": 7.5,
+        "burokrasi_dusuklugu": 5.5,
+        "kobi_startup": 6.0
+      },
+      "average_score": 6.3,
+      "report_path": "01-ulkeler-ve-modeller/polonya-pgz-teknoloji-transferi-modeli.md"
+    },
+    {
+      "id": "singapur-isvicre",
+      "rank": 7,
+      "name": "Singapur & İsviçre",
+      "countries": [
+        "Singapur",
+        "İsviçre"
+      ],
+      "cluster": "Sivil Sanayi & Hibrit",
+      "archetype": "Küçük Ülke Akıllı Tedarik (Smart Buyer)",
+      "actors": [
+        "DSTA",
+        "DSO",
+        "ST Engineering",
+        "Temasek",
+        "armasuisse",
+        "RUAG MRO",
+        "Pilatus",
+        "Mowag"
+      ],
+      "flagship_systems": [
+        "Hunter AFV",
+        "Formidable Fırkateyni",
+        "Primus / Terrex",
+        "Pilatus PC-21",
+        "Piranha V"
+      ],
+      "strength": "Yaşam döngüsü egemenliği & sivil MRO kalkanı",
+      "vulnerability": "İsviçre re-export yasağı kaynaklı sipariş kaybı",
+      "scores": {
+        "inovasyon": 8.5,
+        "seri_uretim": 5.0,
+        "maliyet_etkinligi": 7.5,
+        "stratejik_ozerklik": 6.5,
+        "ihracat_cevikligi": 6.5,
+        "dual_use": 9.0,
+        "savas_olceklenmesi": 5.5,
+        "sermaye_erisimi": 9.0,
+        "burokrasi_dusuklugu": 8.5,
+        "kobi_startup": 7.5
+      },
+      "average_score": 7.35,
+      "report_path": "01-ulkeler-ve-modeller/singapur-isvicre-akilli-tedarik-modeli.md"
+    },
+    {
+      "id": "iran-kuzey-kore",
+      "rank": 15,
+      "name": "İran & Kuzey Kore",
+      "countries": [
+        "İran",
+        "Kuzey Kore"
+      ],
+      "cluster": "Devlet & Holding Odaklı",
+      "archetype": "Ambargo Altında Tersine Mühendislik",
+      "actors": [
+        "MODAFL",
+        "DIO",
+        "HESA",
+        "İkinci Ekonomi Komitesi"
+      ],
+      "flagship_systems": [
+        "Shahed-136",
+        "Mohajer-6",
+        "Fattah / Kheibar",
+        "Hwasong-18",
+        "KN-23"
+      ],
+      "strength": "COTS ile aşırı düşük maliyetli asimetrik caydırıcılık",
+      "vulnerability": "5. nesil havacılık/çip cam tavanı & refah tahribatı",
+      "scores": {
+        "inovasyon": 5.0,
+        "seri_uretim": 8.5,
+        "maliyet_etkinligi": 9.5,
+        "stratejik_ozerklik": 7.0,
+        "ihracat_cevikligi": 4.0,
+        "dual_use": 2.5,
+        "savas_olceklenmesi": 8.5,
+        "sermaye_erisimi": 2.0,
+        "burokrasi_dusuklugu": 6.0,
+        "kobi_startup": 3.0
+      },
+      "average_score": 5.6,
+      "report_path": "01-ulkeler-ve-modeller/iran-kuzey-kore-ambargo-asimetrik-modeli.md"
+    }
+  ]
+}
