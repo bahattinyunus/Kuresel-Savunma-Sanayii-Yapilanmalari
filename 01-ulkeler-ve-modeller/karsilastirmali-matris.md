@@ -1,130 +1,89 @@
-[← Ana Sayfa](../README.md) | [← Türkiye TSKGV Hibrit Modeli](./turkiye-tskgv-hibrit-modeli.md)
+# 📊 15 Küresel Savunma Sanayii Modelinin Karşılaştırmalı Analiz Matrisi
 
-# ⚖️ Küresel Savunma Sanayii Modelleri: Karşılaştırmalı Sentez Matrisi
+[← Ana Sayfa](../README.md) | [Çekirdek-Uydu Hibrit Mimarisi →](../02-optimum-model-ve-turkiye-yol-haritasi/cekirdek-uydu-hibrit-mimarisi.md)
+
+Bu sentez raporu; depoda incelenen **15 temel savunma sanayii yapılanma modelini (22+ ülke)**, 21. yüzyılın yüksek yoğunluklu, ağ merkezli ve yazılım tanımlı harp ortamı kriterlerine göre **10 nicel eksende (1–10 puan)** karşılaştırmakta ve hangi yapısal unsurların optimum **Çekirdek-Uydu Hibrit Modeli**ne yakınsadığını ortaya koymaktadır.
+
+---
+
+## 1. 15 Model × 10 Eksen Nicel Puanlama Matrisi
 
 > [!NOTE]
-> **Metodoloji:** Bu doküman; incelediğimiz 6 küresel savunma sanayii yapılanma modelini **10 objektif sistem mühendisliği ve politik ekonomi kriteri** üzerinden 1–10 ölçeğinde puanlayarak karşılaştırır. Puanlamalar, 2020–2026 dönemindeki güncel tedarik verileri, Ukrayna/Orta Doğu saha performansı, ihracat dinamikleri ve yapısal finansal göstergelere dayanmaktadır. *(Not: "Bürokrasi Yükü" boyutunda **10 = En Düşük Bürokrasi / En Yüksek Çeviklik**, **1 = En Ağır Bürokrasi** anlamına gelir.)*
+> Puanlamalar (1 = Çok Zayıf / Yüksek Risk, 10 = Küresel Ölçekte Lider / En Verimli); açık kaynaklı tedarik süreleri, birim maliyet etkinliği, ihracat çevikliği, seri üretim hacmi, patent/Ar-Ge yoğunluğu ve savaş zamanı dayanıklılığı verilerine dayalı göreli mühendislik ve politik ekonomi değerlendirmesidir.
+
+| # | Model & Ülkeler | İnovasyon Hızı | Seri Üretim | Maliyet Etkinliği | Stratejik Özerklik | İhracat Çevikliği | Dual-Use Yayılımı | Savaş Ölçeklenmesi | Sermaye Erişimi | Bürokrasi Düşüklüğü | KOBİ / Start-Up | **Ort.** |
+| :-: | :--- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| **1** | **[ABD & İngiltere](abd-ingiltere-finansal-ozel-sektor.md)** *(Finansal Özel Sektör)* | 9.5 | 5.5 | 3.5 | 9.5 | 8.5 | 8.5 | 6.0 | 10.0 | 5.0 | 8.5 | **7.45** |
+| **2** | **[Çin & Rusya](cin-rusya-devlet-holdingleri.md)** *(Merkezi Devlet / MCF)* | 6.5 | 9.5 | 8.0 | 9.0 | 5.5 | 6.5 | 9.5 | 8.5 | 3.0 | 3.5 | **6.95** |
+| **3** | **[Fransa, Almanya, İtalya](avrupa-altin-hisse-modeli.md)** *(Altın Hisse)* | 7.5 | 5.5 | 5.0 | 8.0 | 7.5 | 7.5 | 5.0 | 7.5 | 4.5 | 6.0 | **6.40** |
+| **4** | **[İsrail](israil-askeri-kulucka-modeli.md)** *(Askeri Kuluçka)* | 10.0 | 5.0 | 7.0 | 6.5 | 9.0 | 9.5 | 6.0 | 8.5 | 9.5 | 10.0 | **8.10** |
+| **5** | **[Güney Kore](guney-kore-chaebol-modeli.md)** *(Chaebol & DAPA)* | 8.0 | 10.0 | 9.0 | 7.5 | 10.0 | 8.5 | 9.0 | 9.0 | 7.5 | 6.5 | **8.50** |
+| **6** | **[Türkiye](turkiye-tskgv-hibrit-modeli.md)** *(TSKGV + Özel Sektör)* | 8.5 | 7.5 | 8.5 | 8.0 | 9.0 | 6.5 | 8.0 | 6.0 | 7.0 | 7.0 | **7.60** |
+| **7** | **[İsveç & Nordic](isvec-nordic-nis-egemenlik-modeli.md)** *(Niş Egemenlik)* | 9.0 | 5.5 | 8.0 | 7.0 | 8.0 | 8.5 | 6.0 | 7.5 | 8.5 | 8.0 | **7.60** |
+| **8** | **[Japonya](japonya-keiretsu-dual-use-modeli.md)** *(Keiretsu & Dual-Use)* | 8.0 | 6.0 | 4.5 | 8.0 | 4.0 | 9.5 | 5.5 | 8.5 | 5.0 | 5.0 | **6.40** |
+| **9** | **[Hindistan](hindistan-psu-atmanirbhar-modeli.md)** *(PSU + Atmanirbhar)* | 5.5 | 7.0 | 7.5 | 6.5 | 6.0 | 6.0 | 7.5 | 7.0 | 3.5 | 6.0 | **6.25** |
+| **10** | **[Ukrayna](ukrayna-brave1-asimetrik-savas-modeli.md)** *(Brave1 Dağıtık Savaş)* | 9.5 | 8.5 | 9.5 | 4.5 | 5.0 | 7.5 | 9.5 | 4.0 | 9.5 | 10.0 | **7.75** |
+| **11** | **[BAE & Suudi Arabistan](korfez-varlik-fonu-edge-sami-modeli.md)** *(Varlık Fonu / SWF)* | 6.5 | 6.0 | 6.0 | 4.5 | 8.0 | 5.5 | 5.0 | 10.0 | 8.0 | 6.5 | **6.60** |
+| **12** | **[Brezilya](brezilya-embraer-bolgesel-sampiyon-modeli.md)** *(Sivil Şampiyon / BID)* | 7.0 | 6.0 | 7.5 | 6.5 | 8.0 | 8.5 | 5.0 | 5.5 | 6.5 | 6.0 | **6.65** |
+| **13** | **[Polonya](polonya-pgz-teknoloji-transferi-modeli.md)** *(PGZ & Polonizasyon)* | 6.0 | 7.5 | 6.5 | 5.5 | 5.5 | 5.0 | 8.0 | 7.5 | 5.5 | 6.0 | **6.30** |
+| **14** | **[Singapur & İsviçre](singapur-isvicre-akilli-tedarik-modeli.md)** *(Akıllı Tedarik)* | 8.5 | 5.0 | 7.5 | 6.5 | 6.5 | 9.0 | 5.5 | 9.0 | 8.5 | 7.5 | **7.35** |
+| **15** | **[İran & Kuzey Kore](iran-kuzey-kore-ambargo-asimetrik-modeli.md)** *(Ambargo / Asimetrik)* | 5.0 | 8.5 | 9.5 | 7.0 | 4.0 | 2.5 | 8.5 | 2.0 | 6.0 | 3.0 | **5.60** |
 
 ---
 
-## 1. 10 Boyutlu Nicel Karşılaştırma Matrisi (1–10 Ölçeği)
+## 2. Küresel Modellerin 4 Stratejik Kümede Sınıflandırılması
 
-| Değerlendirme Boyutu | 🇺🇸🇬🇧 ABD / İngiltere (Finansal Özel) | 🇨🇳🇷🇺 Çin / Rusya (Devlet Holding) | 🇪🇺 Avrupa (Altın Hisse) | 🇮🇱 İsrail (Askeri Kuluçka) | 🇰🇷 Güney Kore (Chaebol) | 🇹🇷 Türkiye (TSKGV + Özel) |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **1. İnovasyon Hızı (Deep-Tech & Yazılım)** | **9,5** | 6,5 *(Çin: 8,0 / Rusya: 5,0)* | 7,0 | **9,5** | 7,5 | 8,0 |
-| **2. Seri Üretim Kapasitesi (Barış Zamanı)** | 6,5 | **9,0** | 6,0 | 5,0 | **9,5** | 7,5 |
-| **3. Maliyet Etkinliği (Birim Fiyat / Performans)** | 4,0 | **8,5** | 5,5 | 7,0 | **9,0** | **8,5** |
-| **4. Stratejik Özerklik (Ambargo Direnci)** | **9,0** | **9,0** | 7,5 *(Fransa: 9,0)* | 5,5 | 6,5 | 8,0 |
-| **5. İhracat Çevikliği ve Politik Esneklik** | 7,5 | 6,0 | 6,5 | 8,5 | **9,5** | **9,0** |
-| **6. Sivil Teknoloji Yayılımı (Dual-Use)** | **9,0** | 7,0 *(Çin MCF: 8,5)* | 7,0 | **9,5** | 8,0 | 6,5 |
-| **7. Savaş Zamanı Ölçeklenme (Surge)** | 5,5 | **9,5** | 5,0 | 5,0 | **9,0** | 7,5 |
-| **8. Sermaye Erişimi (Borsa / VC / Devlet)** | **10,0** | 8,5 | 7,0 | **9,0** | 8,5 | 6,5 |
-| **9. Bürokrasi Azlığı / Karar Çevikliği** | 6,0 *(New Def: 8,5)* | 5,0 | 4,0 | **9,5** | 8,0 | 7,5 |
-| **10. KOBİ ve Girişim Katılımı** | 8,0 | 4,5 | 6,0 | **9,5** | 6,0 | 7,0 |
-| **GENEL ORTALAMA (100 Üzerinden)** | **75,0** | **73,5** | **61,5** | **78,0** | **81,5** | **76,0** |
-
-> [!IMPORTANT]
-> **Okuma Notu:** Genel ortalama puanı, hiçbir modelin her koşulda "mutlak en iyi" olduğu anlamına gelmez. Örneğin ABD-İngiltere modeli **çığır açıcı 6. nesil inovasyon ve sermaye erişiminde** rakipsizken; Çin-Rusya modeli **topyekûn savaş mobilizasyonunda**, Güney Kore **hızlı konvansiyonel seri üretimde**, İsrail ise **yazılım ve saha-laboratuvar hızında** zirvededir.
-
----
-
-## 2. Yapısal Karakteristikler ve Risk Profili Özeti
-
-| Model | Temel Mülkiyet | Ana Finansman Kaynağı | Birincil Güçlü Kas | Kronik Yapısal Zafiyet |
-| :--- | :--- | :--- | :--- | :--- |
-| **ABD / İngiltere** | %100 Özel (Halka Açık) | Savunma Bütçesi + Wall Street + Defense VC | TRL 1–4 temel inovasyon (DARPA) ve New Defense yazılım dalgası | Cost-Plus maliyet enflasyonu, temettü baskısı, mühimmat *surge* krizi |
-| **Çin / Rusya** | %100 Devlet (SOE) | Merkezi Devlet Bütçesi + Devlet Bankaları | Kâr baskısız 20–30 yıllık projeler, anında harp ekonomisi | Bürokratik atalet, yaptırım/çip kırılganlığı, alt kademe şeffaflık |
-| **Avrupa (FR/DE/IT)** | Karma Özel + Altın Hisse | Ulusal Bütçeler + AB Fonları (EDF/PESCO) | Hassas mühendislik, yabancı devralmaya karşı yasal zırh | Çok uluslu *workshare* kavgaları (FCAS/MGCS), aşırı regülasyon |
-| **İsrail** | Devlet + Özel Triad + Start-up | Yüksek İhracat (%70–80) + Küresel VC + ABD FMF | Unit 8200 / Talpiot insan kaynağı, *Field-to-Lab* sıfır bürokrasi | Ağır platform ve yüksek adetli mühimmat üretim kapasitesi eksikliği |
-| **Güney Kore** | Devlet Ar-Ge + Özel Chaebol | Devlet Ar-Ge + Eximbank Kredileri + Sivil Ölçek | Dünyanın en hızlı sıcak üretim hatları ve maliyet-etkin teslimat | Uçak/tank motoru gibi kritik itki sistemlerinde Batı lisans bağımlılığı |
-| **Türkiye** | TSKGV Vakıf + Girişimci Özel | SSDF Fonu + Artan İhracat Gelirleri | Ambargoya dirençli çift motorlu yapı, *combat-proven* hızlı iterasyon | Vakıf-özel rol çakışması (dikey tekelleşme), Defense VC ve itki açığı |
-
----
-
-## 3. Stratejik Konumlandırma Haritası: İnovasyon Çevikliği vs. Endüstriyel Ölçek
-
-Aşağıdaki diyagram, 6 modelin iki temel eksen (**İnovasyon/Yazılım Çevikliği** ile **Seri Üretim/Harp Ölçeklenmesi**) üzerindeki konumunu ve optimum **"Çekirdek-Uydu Hibrit Modeli"**ne yakınsama vektörlerini göstermektedir:
+15 ülke/bölge modeli, sermaye kaynağı ve kurumsal mimariye göre **4 büyük stratejik aileye** ayrılır:
 
 ```mermaid
-flowchart TB
-    subgraph YuksekInovasyon["Yüksek İnovasyon & Yazılım Çevikliği"]
-        direction LR
-        IL["🇮🇱 İsrail: Askeri Kuluçka (Yüksek Çeviklik / Düşük Ağır Ölçek)"]
-        US["🇺🇸🇬🇧 ABD & İngiltere: Finansal Özel + New Defense (Yüksek İnovasyon / Mühimmat Darboğazı)"]
-    end
+flowchart TD
+    ROOT["15 Küresel Savunma Sanayii Modeli"]
 
-    subgraph Sentez["🏆 Hedef Sentez: 3 Katmanlı Çekirdek-Uydu Hibrit Mimarisi"]
-        OPT["Katman 1: Stratejik Çekirdek + Katman 2: Seri Üretim + Katman 3: Deep-Tech Kuluçka"]
-    end
+    C1["A. Piyasa & Sermaye Odaklılar\n• ABD & İngiltere (Prime/VC)\n• İsrail (Kuluçka/VC)\n• İsveç & Nordic (Sabırlı Sermaye)"]
+    C2["B. Devlet & Holding Odaklılar\n• Çin & Rusya (SOE/MCF)\n• Hindistan (DPSU/Atmanirbhar)\n• Polonya (PGZ + ToT)\n• İran & K. Kore (Ambargo/Devlet)"]
+    C3["C. Sivil Sanayi & Hibrit Şampiyonlar\n• Güney Kore (Chaebol)\n• Japonya (Keiretsu)\n• Fransa/Almanya/İtalya (Altın Hisse)\n• Brezilya (Embraer)\n• Singapur & İsviçre (Smart Buyer)"]
+    C4["D. Yeni Nesil Hızlı Ölçeklenen Hibritler\n• Türkiye (TSKGV + Özel Sektör)\n• Ukrayna (Brave1 Dağıtık Savaş)\n• BAE & Suudi Arabistan (SWF/EDGE/SAMI)"]
 
-    subgraph YuksekOlcek["Yüksek Seri Üretim & Endüstriyel Ölçek"]
-        direction LR
-        KR["🇰🇷 Güney Kore: Chaebol Modeli (En Yüksek Teslimat Hızı / Lisans Bağımlılığı)"]
-        CN["🇨🇳🇷🇺 Çin & Rusya: Devlet Holdingleri (En Yüksek Harp Mobilizasyonu / Bürokrasi)"]
-    end
+    OPT["🏆 Sentez Hedef:\nÇekirdek-Uydu Hibrit Ekosistem Modeli\n(Katman 1 Çekirdek + Katman 2 Entegratör + Katman 3 Deep-Tech)"]
 
-    subgraph HibritGecis["Dengeli / Geçiş Modelleri"]
-        direction LR
-        TR["🇹🇷 Türkiye: TSKGV + Özel Sektör (Çift Motorlu Denge / Dikey Tekel Riski)"]
-        EU["🇪🇺 Avrupa: Altın Hisse (Yüksek Kalite / Workshare Sürtünmesi)"]
-    end
+    ROOT --> C1
+    ROOT --> C2
+    ROOT --> C3
+    ROOT --> C4
 
-    IL -->|"Field-to-Lab & Deep-Tech Kuluçka"| OPT
-    US -->|"DARPA & Defense VC Mekaniği"| OPT
-    KR -->|"Sıcak Hat & Eximbank Ölçeği"| OPT
-    CN -->|"Stratejik Sabır & MCF Altyapısı"| OPT
-    TR -->|"6 Yapısal Reformla En Yakın Geçiş Adayı"| OPT
-    EU -.->|"PESCO/EDF & Altın Hisse Koruması"| OPT
+    C1 -->|"DARPA + Kuluçka + MOSA"| OPT
+    C2 -->|"Uzun Vadeli Çekirdek Ar-Ge"| OPT
+    C3 -->|"Sıcak Seri Üretim + Dual-Use"| OPT
+    C4 -->|"TSKGV Çekirdek + 2 Haftalık İterasyon"| OPT
 ```
 
 ---
 
-## 4. Stratejik Sentez: Hangi Boyutta Kimden Ne Öğrenilmeli?
+## 3. Her Eksende "En İyi Uygulama" (Best-in-Class) vs. Yapısal Tuzak
 
-21. yüzyılın yapay zeka destekli, otonom sürü tabanlı ve aynı zamanda yüksek mühimmat tüketimli hibrit harp ortamında (Ukrayna ve Kızıldeniz örneklerinin kanıtladığı üzere), hiçbir ülke yalnızca "pahalı az sayıda üstün platform"la ya da yalnızca "ucuz kitle üretimi"yle caydırıcılık sağlayamaz.
-
-Bu nedenle ideal savunma mimarisi, her modelin en güçlü kasını sentezlemek zorundadır:
-
-1. **ABD'den Alınacak Ders:** Klasik ihale kanunlarından muaf, başarısızlık toleranslı **DARPA** Ar-Ge mekanizması ve **Defense VC** sermaye piyasası enstrümanları.
-2. **Çin'den Alınacak Ders:** Sivil sanayinin (tersane, pil, elektronik, yapay zeka) askeri kapasiteye entegre edildiği **Askeri-Sivil Füzyon (MCF)** ve kritik hammadde egemenliği.
-3. **Avrupa'dan Alınacak Ders:** Stratejik varlıkların yabancı sermayeye geçişini engelleyen **Altın Hisse** koruma zırhı ve **DGA** tipi mühendislik otoritesi.
-4. **İsrail'den Alınacak Ders:** Askeri yetenek havuzunu doğrudan girişimciliğe bağlayan **Unit 8200 / Talpiot** kuluçka döngüsü ve sıfır bürokrasili *Field-to-Lab* iterasyonu.
-5. **Güney Kore'den Alınacak Ders:** Sıcak üretim hatlarını ayakta tutan **Eximbank** destekli agresif ihracat finansmanı ve otomotiv/tersane standartlarında yalın seri üretim.
-6. **Türkiye'nin Özgün Avantajı:** **TSKGV vakıf çekirdeği** ile **Baykar benzeri girişimci özel sektörü** aynı çatı altında barındırması, bu 5 küresel en iyi pratiği tek bir **Çekirdek-Uydu Hibrit Mimarisi** içinde birleştirmek için benzersiz bir kurumsal zemin sunmaktadır.
-
----
-
-## 5. Kriter Bazlı Liderlik ve Kırılganlık Analizi
-
-Aşağıdaki özet tablo, her bir değerlendirme boyutunda küresel en iyi pratiği (*Best-in-Class*) ve en yüksek yapısal riski taşıyan modeli doğrudan karşılaştırmaktadır:
-
-| Boyut | Lider Model(ler) | Neden Lider? | En Kırılgan Model(ler) | Kırılganlık Sebebi |
-| :--- | :--- | :--- | :--- | :--- |
-| **İnovasyon Hızı** | ABD (New Defense/DARPA) & İsrail | Başarısızlık toleranslı fonlama, *Field-to-Lab* çevikliği ve yüksek VC yoğunluğu. | Rusya & Klasik Avrupa Bürokrasisi | Ağır hiyerarşi, ihale gecikmeleri ve yaptırım izolasyonu. |
-| **Seri Üretim & Surge** | Güney Kore & Çin/Rusya | Sıcak hatlar, sivil tersane/otomotiv ölçeği ve doğrudan devlet mobilizasyonu. | İsrail & Avrupa | Küçük iç ölçek (İsrail) ve barış zamanı kapatılan üretim hatları (Avrupa). |
-| **Maliyet Etkinliği** | Güney Kore, Çin & Türkiye | Yalın üretim, düşük mühendislik/işgücü maliyeti ve rekabetçi fiyatlama. | ABD (Prime) & Avrupa | Cost-Plus sözleşmeler, temettü baskısı ve *workshare* mükerrerliği. |
-| **Stratejik Özerklik** | ABD, Çin & Fransa | Motor, çip, nükleer tahrik ve temel malzemede uçtan uca yerli kabiliyet. | İsrail & Güney Kore | Ağır platform/mühimmatta (İsrail) ve itki lisanslarında (G. Kore) ABD bağımlılığı. |
-| **İhracat Çevikliği** | Güney Kore & Türkiye | Esnek ToT, hızlı teslimat, Eximbank/devlet desteği ve siyasi ön koşulsuzluk. | Rusya & Almanya | CAATSA yaptırımları (Rusya) ve katı parlamento ihracat vetoları (Almanya). |
-| **Sivil Yayılım (Dual-Use)** | İsrail, ABD & Çin (MCF) | Güçlü VC *spin-off* kültürü ve sivil-askeri çift yönlü teknoloji akışı. | Rusya & Türkiye (Gelişmekte) | Savunma patentlerinin sivil ticarileşme (TTO/spin-off) mekanizmalarının sınırlılığı. |
+| Analiz Ekseni | Küresel Lider (Best-in-Class) | Neden Lider? | En Kırılgan Yapı / Tuzak |
+| :--- | :--- | :--- | :--- |
+| **İnovasyon & Yazılım Hızı** | İsrail, Ukrayna (*Brave1*), ABD (*New Defense*) | Sahadan atölyeye haftalık iterasyon ve sıfır bürokrasi | Klasik kamu tekelleri (OFB, eski Sovyet OKB) |
+| **Seri Üretim & Teslimat Hızı** | Güney Kore (*Chaebol*), Çin (*CSSC/MCF*), Ukrayna (FPV) | Sıcak üretim hatları ve sivil ağır sanayi entegrasyonu | ABD *Just-in-Time* tek kaynaklı tedarik zinciri |
+| **Maliyet-Etkinlik Oranı** | Ukrayna (FPV/USV), İran (COTS), Güney Kore, Türkiye | COTS/ticari alt sistem ve sabit fiyatlı rekabet | ABD *Cost-Plus* sözleşmeleri ve Japonya düşük adet tuzağı |
+| **Derin Teknoloji & Malzeme** | ABD, Japonya (*Toray/IHI/GaN*), Çin, İsveç | Yarı iletken, tek kristal motor ve malzeme bilimi tabanı | Varlık fonu (SWF) ve yalnızca montaja dayalı offset modelleri |
+| **İhracat Çevikliği & Finansman** | Güney Kore (*Eximbank*), Türkiye, İsrail, Brezilya (*BNDES*) | Devlet kredisi + hızlı teslimat + ITAR-free esneklik | İsviçre yeniden ihracat (*re-export*) yasağı ve Japonya eski 3 İlke kısıtı |
+| **Dual-Use Sivil Yayılım** | Japonya, İsrail, Singapur (*ST Eng.*), ABD, Brezilya | Savunma ve sivil gelirin birbirini çapraz sübvanse etmesi | Kapalı ambargo ekonomileri ve salt askeri kamu fabrikaları |
+| **Küçük Ülke Optimizasyonu** | İsveç (*Saab/MOSA*), Singapur (*DSTA/DSO*), İsrail | Seçici egemenlik: kritik yazılım/sensörde tam kontrol | "Her şeyi sıfırdan yerli yapma" kaynak israfı |
 
 ---
 
-## 6. Politika ve Sistem Mühendisliği Sonuçları
+## 4. Türkiye'nin Konumu ve 15 Modelden Alınacak Somut Dersler
 
-Bu karşılaştırmalı sentez, 21. yüzyıl savunma sanayii mimarisinde üç temel yasayı ortaya koymaktadır:
+Türkiye ([TSKGV + Özel Sektör Hibrit Modeli](turkiye-tskgv-hibrit-modeli.md)), **7.60 ortalama puanla** 15 model arasında ilk 5 içerisinde yer almakta; ancak **Sermaye Erişimi (6.0)** ve **Dual-Use Yayılımı (6.5)** eksenlerinde belirgin bir sıçrama potansiyeli barındırmaktadır:
 
-1. **Salt Piyasa Yanılgısı:** Savunma piyasası tam rekabetçi bir serbest piyasa değildir; alıcı tektir (monopson). Tamamen finansallaşmış özel sektöre bırakıldığında şirketler mühendislik kapasitesi yerine hisse geri alımına odaklanır ve birim maliyetler patlar.
-2. **Salt Devlet Yanılgısı:** Tamamen merkezi devlet holdinglerine bırakılan yapılar, kitle üretiminde güçlü olsalar da yazılım tanımlı harp, yapay zeka ve otonom sürüler çağında rekabet yoksunluğu nedeniyle teknolojik atalete sürüklenir.
-3. **Optimum Denge (Çekirdek-Uydu Hibrit Mimarisi):** En rasyonel model; uzun vadeli ağır teknoloji ve altyapı riskini **Stratejik Çekirdek**'in (Devlet/Vakıf), seri üretim ve entegrasyonu **Ölçekli Entegratörler**'in, yıkıcı yazılım ve otonomi inovasyonunu ise **KOBİ ve Deep-Tech Kuluçka Ağı**'nın üstlendiği, **MOSA** açık mimari standartlarıyla birbirine bağlanan 3 katmanlı yapıdır.
+1. **Güney Kore'den:** *Eximbank* destekli agresif ihracat finansmanı ve sivil ağır sanayiyi (otomotiv, tersane) sıcak savunma hattına entegre etme modeli.
+2. **İsrail & Ukrayna'dan:** *Unit 8200 / Brave1* tarzı *Field-to-Lab* hızlı kodifikasyon ve 2–4 haftalık elektronik harp/yazılım adaptasyon döngüsü.
+3. **İsveç'ten:** *Gripen E* tipi uçuş-kritik / görev-kritik yazılım ayrıştırması (**MOSA**) ve düşük yaşam döngüsü maliyeti disiplini.
+4. **Singapur & Brezilya'dan:** *ST Engineering* ve *Embraer* gibi sivil havacılık/medikal/MRO gelirleriyle savunma Ar-Ge'sini sübvanse eden **Dual-Use** bilanço kalkanı.
+5. **ABD'den:** Klasik ihale kanunundan muaf, başarısızlık toleranslı **DARPA / OTA** radikal Ar-Ge fonlama mekanizması.
+6. **Japonya & Polonya'dan Kaçınılacak Dersler:** Çoklu tedarikçi lojistik karmaşası (3 farklı tank sorunu), alt yüklenici kâr marjı erozyonu (*supplier exodus*) ve *ITAR* bağımlılığının ihracat vetosuna dönüşmesi.
 
 ---
 
-## 🔗 Bölüm 1 Navigasyonu
-
-* [← Ana Sayfa](../README.md)
-* [1. ABD ve Birleşik Krallık — Finansal-Endüstriyel Özel Sektör](./abd-ingiltere-finansal-ozel-sektor.md)
-* [2. Çin ve Rusya — Merkezi Devlet Holdingleri](./cin-rusya-devlet-holdingleri.md)
-* [3. Avrupa — Stratejik "Altın Hisse" ve Ulusal Şampiyonlar](./avrupa-altin-hisse-modeli.md)
-* [4. İsrail — Askeri Kuluçka ve İhracat Odaklı Ekosistem](./israil-askeri-kulucka-modeli.md)
-* [5. Güney Kore — Chaebol ve Devlet Güdümlü İhracat Modeli](./guney-kore-chaebol-modeli.md)
-* [6. Türkiye — TSKGV Vakıf Şirketleri + Girişimci Özel Sektör](./turkiye-tskgv-hibrit-modeli.md)
+[← Ana Sayfa](../README.md) | [Çekirdek-Uydu Hibrit Mimarisi →](../02-optimum-model-ve-turkiye-yol-haritasi/cekirdek-uydu-hibrit-mimarisi.md) | [Türkiye Yapısal Reform Önerileri →](../02-optimum-model-ve-turkiye-yol-haritasi/turkiye-yapisal-reform-onerileri.md)
