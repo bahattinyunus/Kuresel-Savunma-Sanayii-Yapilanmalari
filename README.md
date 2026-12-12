@@ -350,10 +350,12 @@ Kuresel-Savunma-Sanayii-Yapilanmalari/
 * **Sözlük & Kaynakça:** 102 terimli kavram sözlüğü için [SOZLUK.md](SOZLUK.md), uluslararası standartlar (IEC, ISO, MIL-STD, DO-178C) ve mevzuat referansları için [KAYNAKCA.md](KAYNAKCA.md) dosyasına bakabilirsiniz.
 * **Lisans:** Bu proje [MIT License](LICENSE) ile lisanslanmıştır.
 
+---
+
 <!-- ARAT-DYNAMICS-BRAND -->
 <p align="center">
   <a href="https://github.com/ARAT-DYNAMICS">
-    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-SOFTWARE%20%26%20OPEN%20SOURCE-111827?style=for-the-badge" alt="Software & Open Source" />
+    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-SOFTWARE%20%26%20OPEN%20SOURCE-111827?style=for-the-badge" alt="Arat Dynamics" />
   </a>
 </p>
 
